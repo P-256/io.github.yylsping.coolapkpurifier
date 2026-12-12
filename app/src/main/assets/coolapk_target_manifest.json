@@ -1726,6 +1726,106 @@
           "manualCheckMethod": "ྈ"
         }
       }
+    },
+    {
+      "versionCode": 2612081,
+      "versionName": "16.7.5",
+      "status": "validated",
+      "targets": {
+        "detailSponsor": {
+          "kind": "detailSponsor",
+          "methodName": "getDetailSponsorCard",
+          "ownerClass": "com.coolapk.market.model.$$AutoValue_Feed",
+          "returnType": "com.coolapk.market.model.Entity"
+        },
+        "detailSponsorUi": {
+          "kind": "detailSponsorUi",
+          "ownerClass": "com.coolapk.market.view.ad.ׯ",
+          "methodName": "ޅ",
+          "layoutField": "ކ",
+          "entityClass": "com.coolapk.market.model.Entity",
+          "entityTemplateGetter": "getEntityTemplate",
+          "entityTemplate": "sponsorForFeedDetail",
+          "adHelperClass": "com.coolapk.market.view.ad.EntityAdHelper",
+          "bindingComponentClass": "androidx.databinding.DataBindingComponent",
+          "viewHolderClass": "androidx.recyclerview.widget.RecyclerView$ViewHolder"
+        },
+        "replySponsor": {
+          "kind": "replySponsor",
+          "ownerClass": "gi5",
+          "methodName": "ޅ",
+          "layoutField": "ވ",
+          "entityClass": "com.coolapk.market.model.Entity",
+          "entityTemplateGetter": "getEntityTemplate",
+          "entityTemplate": "feedDetailReplySponsorCard",
+          "adHelperClass": "com.coolapk.market.view.ad.EntityAdHelper",
+          "bindingComponentClass": "androidx.databinding.DataBindingComponent",
+          "viewHolderClass": "androidx.recyclerview.widget.RecyclerView$ViewHolder"
+        },
+        "sameTopic": {
+          "eventClass": "ln7",
+          "entityClass": "com.coolapk.market.model.Entity",
+          "entityTemplate": "feedRecommendListCard",
+          "kind": "sameTopic",
+          "semanticMethod": "ຈ",
+          "entityTemplateGetter": "getEntityTemplate",
+          "ownerClass": "com.coolapk.market.view.cardlist.MainV8ListFragment",
+          "cardGetter": "Ԩ",
+          "ownerParentClass": "com.coolapk.market.view.cardlist.EntityListFragment",
+          "eventHandler": "onInsertRecommendListEvent",
+          "anchorGetter": "Ϳ"
+        },
+        "topicDeviceRecommend": {
+          "parameterTypes": [
+            "com.coolapk.market.model.Feed",
+            "gw4",
+            "androidx.compose.runtime.Composer",
+            "int"
+          ],
+          "kind": "staticAssembler",
+          "methodName": "ލ",
+          "ownerClass": "gw4",
+          "returnType": "kotlin.Unit"
+        },
+        "topicDeviceRecommendUi": {
+          "kind": "staticAssembler",
+          "ownerClass": "qc5",
+          "methodName": "ԭ",
+          "parameterTypes": [
+            "androidx.compose.ui.Modifier",
+            "com.coolapk.market.model.FeedTarget",
+            "com.coolapk.market.view.feed.reply.FeedDetailV13ViewModel",
+            "androidx.compose.runtime.Composer",
+            "int"
+          ],
+          "returnType": "void"
+        },
+        "autoComment": {
+          "parameterTypes": [
+            "com.coolapk.market.view.cardlist.EntityListFragment"
+          ],
+          "kind": "staticAssembler",
+          "methodName": "Ϳ",
+          "ownerClass": "com.coolapk.market.view.cardlist.component.RecyclerViewItemFullVisibleControllerKt",
+          "returnType": "void"
+        },
+        "autoCommentPrompt": {
+          "kind": "staticAssembler",
+          "ownerClass": "com.coolapk.market.view.cardlist.component.RecyclerViewItemFullVisibleControllerKt$addAutoShowFeedCommentView$1",
+          "methodName": "Ԫ",
+          "parameterTypes": [
+            "com.coolapk.market.view.cardlist.EntityListFragment",
+            "kotlin.ranges.IntRange"
+          ],
+          "returnType": "kotlin.Unit"
+        },
+        "relatedData": {
+          "kind": "relatedData",
+          "ownerClass": "com.coolapk.market.model.$$AutoValue_Feed",
+          "methodName": "getRelatedData",
+          "returnType": "java.util.List"
+        }
+      }
     }
   ]
 }
